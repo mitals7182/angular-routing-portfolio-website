@@ -1,0 +1,69 @@
+.contact {
+  padding: 60px 20px;
+  background: #020617;
+  color: white;
+  text-align: center;
+}
+
+/* heading */
+.contact h1 {
+  font-size: 2rem;
+  margin-bottom: 15px;
+  color: yellow;
+}
+
+/* description */
+.contact p {
+  color: #cbd5f5;
+  margin-bottom: 20px;
+}
+
+/* contact info box */
+.contact-info {
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+  max-width: 400px;
+  margin: 20px auto;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.contact-info p {
+  margin: 8px 0;
+}
+
+/* highlight labels */
+.contact-info strong {
+  color: #38bdf8;
+}
+
+/* social section */
+.social {
+  margin-top: 25px;
+}
+
+/* social links */
+.social a {
+  display: inline-block;
+  margin: 10px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  background: #334155;
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+/* hover effect */
+.social a:hover {
+  background: #38bdf8;
+  color: black;
+  transform: translateY(-3px);
+}
+
+/* responsive */
+@media (max-width: 600px) {
+  .contact-info {
+    width: 90%;
+  }
+}

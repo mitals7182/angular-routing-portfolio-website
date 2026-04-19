@@ -1,0 +1,81 @@
+.projects {
+  padding: 40px 20px;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+/* heading */
+.projects h1 {
+  margin-bottom: 30px;
+  font-size: 2rem;
+  color: yellow;
+}
+
+/* grid layout */
+.project-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* card */
+.project-item {
+  background: #2e3c5c;
+  padding: 20px;
+  border-radius: 12px;
+  width: 280px;
+  text-align: left;
+  transition: 0.3s;
+}
+
+/* hover effect */
+.project-item:hover {
+  transform: translateY(-8px);
+}
+
+/* title */
+.project-item h2 {
+  margin-bottom: 10px;
+  font-size: 1.3rem;
+}
+
+/* description */
+.project-item p {
+  font-size: 0.95rem;
+  color: #cbd5f5;
+  margin-bottom: 15px;
+}
+
+/* tech tags */
+.language {
+  display: inline-block;
+  background: rgb(67, 130, 219);
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  margin-right: 5px;
+  margin-bottom: 10px;
+}
+
+/* link button */
+.project-item a {
+  display: inline-block;
+  margin-top: 10px;
+  text-decoration: none;
+  color: #38bdf8;
+  font-weight: 500;
+}
+
+.project-item a:hover {
+  color: #0ea5e9;
+}
+
+/* responsive */
+@media (max-width: 600px) {
+  .project-item {
+    width: 100%;
+  }
+}
+
